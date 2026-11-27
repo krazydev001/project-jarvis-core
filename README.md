@@ -1,3 +1,4 @@
+hello 
 # 🛡️ JARVIS 1.0
 
 ## AI Tactical HUD • Hardware Monitoring • Voice AI Assistant
